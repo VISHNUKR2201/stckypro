@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HR Employers – Stackly</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    
+    <!-- NAVBAR -->
+<header class="header">
+    <nav class="nav">
+
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="assets/logo-removebg-preview.png" 
+                     alt="Stackly Logo"
+                     class="logo-img">
+            </a>
+        </div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="hr-employers.html">HR Employers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+
+        <div class="nav-toggle" id="navToggle">☰</div>
+    </nav>
+</header>
+
+
+    <main class="page" style="margin-top:90px;max-width:1100px;">
+
+        <section class="container">
+            <div class="section-head section-head--green"><h2 class="section-heading">HR & Employers</h2></div>
+            <p style="text-align:center;color:#475569;">Partner with Stackly to recruit, onboard, and grow exceptional talent. We provide streamlined processes, transparent communication, and measurable outcomes for your organization.</p>
+        </section>
+
+        <section class="page about-block bg-light hr-team">
+            <div class="section-head section-head--navy"><h2 class="section-title">Our HR Team</h2></div>
+            <div class="governors-grid">
+                <div class="governor-card" onclick="openHrModal('Aisha Patel', 'HR Director', 'Aisha brings over 15 years of strategic HR leadership experience, specializing in organizational development, talent management, and employee engagement initiatives. She has successfully led multiple digital transformation projects and is passionate about creating inclusive workplace cultures.')">
+                    <img src="assets/Aisha Patel.jpg" alt="HR Lead"/>
+                    <h3>Aisha Patel</h3>
+                    <p>HR Director</p>
+                </div>
+                <div class="governor-card" onclick="openHrModal('Michael Chen', 'Talent Acquisition Manager', 'Michael specializes in technical recruitment and employer branding with 8+ years of experience in the IT industry. He has successfully built high-performing engineering teams and implemented innovative sourcing strategies that reduced time-to-hire by 40%.')">
+                    <img src="assets/Michael Chen.jpg" alt="HR Manager"/>
+                    <h3>Michael Chen</h3>
+                    <p>Talent Acquisition Manager</p>
+                </div>
+                <div class="governor-card" onclick="openHrModal('Priya Verma', 'HR Business Partner', 'Priya is a certified HR professional with expertise in performance management, learning & development, and employee relations. She has designed and implemented comprehensive HR programs that improved employee satisfaction scores by 35%.')">
+                    <img src="assets/Priya.webp" alt="HR Business Partner"/>
+                    <h3>Priya Verma</h3>
+                    <p>HR Business Partner</p>
+                </div>
+                <div class="governor-card" onclick="openHrModal('Daniel Ruiz', 'Compensation & Benefits Specialist', 'Daniel brings 10 years of expertise in compensation analysis, benefits administration, and HR analytics. He has developed competitive compensation structures and implemented data-driven benefits programs that improved retention rates by 25%.')">
+                    <img src="assets/Daniel Ruiz.jpg" alt="Compensation Specialist"/>
+                    <h3>Daniel Ruiz</h3>
+                    <p>Compensation & Benefits</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="container" style="margin-top:24px;">
+            <div class="section-head section-head--rose"><h2 class="section-heading">Employer Services</h2></div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <img class="feature-icon" src="assets/Talent Acquisition.jpg" alt="Talent Acquisition" />
+                    <div class="feature-text">
+                        <h3>Talent Acquisition</h3>
+                        <p>Structured sourcing, screening, and interviewing to deliver the right candidates quickly.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <img class="feature-icon" src="assets/Onboarding & Orientation.webp" alt="Onboarding" />
+                    <div class="feature-text">
+                        <h3>Onboarding & Orientation</h3>
+                        <p>Frictionless onboarding with role clarity, documentation, and culture immersion.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <img class="feature-icon" src="assets/Compliance & Policies.jpg" alt="Compliance" />
+                    <div class="feature-text">
+                        <h3>Compliance & Policies</h3>
+                        <p>Guidance on HR policies, labor regulations, and audit‑ready documentation.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <img class="feature-icon" src="assets/Payroll & Benefits.jpg" alt="Payroll" />
+                    <div class="feature-text">
+                        <h3>Payroll & Benefits</h3>
+                        <p>Accurate payroll, benefits administration, and cost‑effective compensation planning.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <img class="feature-icon" src="assets/SEO Trainee.jpg" alt="Training" />
+                    <div class="feature-text">
+                        <h3>Training & Development</h3>
+                        <p>Role‑based learning paths and workshops to upskill teams and leaders.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <img class="feature-icon" src="assets/Geospatial Applications" alt="Branding" />
+                    <div class="feature-text">
+                        <h3>Employer Branding</h3>
+                        <p>Campaigns that strengthen your market presence and attract top talent.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+<!-- MODAL FOR JOB DETAILS -->
+<div id="jobModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeJobModal">&times;</span>
+        <div id="jobModalBody"></div>
+    </div>
+</div>
+
+<!-- MODAL FOR CULTURE DETAILS -->
+<div id="cultureModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeCultureModal">&times;</span>
+        <div id="cultureModalBody"></div>
+    </div>
+</div>
+
+<!-- MODAL FOR HR DETAILS -->
+<div id="hrModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeHrModal">&times;</span>
+        <div id="hrModalBody"></div>
+    </div>
+</div>
+
+    <footer class="footer">
+    <div class="footer-container">
+
+        <!-- BRAND / ADDRESS -->
+        <div class="footer-section brand">
+    <img src="assets/logo-removebg-preview.png" class="footer-logo-img" alt="Stackly Logo">
+            <p>Next-Gen Digital Solutions for modern businesses.</p>
+            <p>Next-Gen Digital Solutions for modern businesses.</p>
+            <p>
+                Address: MMR Complex, Tech City, Tamil Nadu<br>
+                Phone: +1 8855785460<br>
+                Email: stackly.@info.com
+            </p>
+        </div>
+
+        <!-- ABOUT COMPANY -->
+        <div class="footer-section about">
+            <h3>About Company</h3>
+            <p>We deliver trusted digital solutions for businesses worldwide.</p>
+
+            <a class="footer-btn" href="about.html">More Info</a>
+            <a class="footer-btn" href="contact.html">Contact Us</a>
+        </div>
+
+        <!-- HELP LINKS -->
+        <div class="footer-section links">
+            <h3>Help Us</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Service</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="policy.html">Policy</a></li>
+                <li><a href="refunds.html">Refunds</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="footer-section newsletter">
+            <h3>Newsletter</h3>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" target="_blank"><img src="assets/facebook.png"></a>
+                <a href="https://www.instagram.com/" target="_blank"><img src="assets/instagram.png"></a>
+                <a href="https://www.linkedin.com/in?_l=en_US" target="_blank"><img src="assets/linkedin.png"></a>
+            </div>
+
+            <form class="search-bar">
+                <input type="text" placeholder="Search here...">
+                <button type="submit">Go</button>
+            </form>
+
+            <p class="note">Stay updated with Stackly technology insights.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">© 2024 Stackly — All Rights Reserved</div>
+</footer>
+
+
+    <script src="script.js"></script>
+    </body>
+    </html>

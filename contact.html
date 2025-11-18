@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us – Stackly</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="nav">
+
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="assets/logo-removebg-preview.png" 
+                     alt="Stackly Logo"
+                     class="logo-img">
+            </a>
+        </div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="hr-employers.html">HR Employers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+
+        <div class="nav-toggle" id="navToggle">☰</div>
+    </nav>
+</header>
+
+<!-- CONTACT SECTION -->
+<main class="contact-container text-center">
+    <h1 class="contact-title">Get in Touch</h1>
+    <p class="contact-subtitle">We are here to help you. Feel free to reach us anytime.</p>
+
+    <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button class="btn-filled" type="submit">Send Message</button>
+    </form>
+</main>
+
+<!-- POPUP MESSAGE -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <h2>Message Sent ✔</h2>
+        <p>Thank you! We will contact you soon.</p>
+        <button id="closePopup" class="popup-btn">OK</button>
+    </div>
+</div>
+
+<!-- MODAL FOR JOB DETAILS -->
+<div id="jobModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeJobModal">&times;</span>
+        <div id="jobModalBody"></div>
+    </div>
+</div>
+
+<!-- MODAL FOR CULTURE DETAILS -->
+<div id="cultureModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeCultureModal">&times;</span>
+        <div id="cultureModalBody"></div>
+    </div>
+</div>
+
+<!-- MODAL FOR HR DETAILS -->
+<div id="hrModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeHrModal">&times;</span>
+        <div id="hrModalBody"></div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- BRAND / ADDRESS -->
+        <div class="footer-section brand">
+    <img src="assets/logo-removebg-preview.png" class="footer-logo-img" alt="Stackly Logo">
+            <p>Next-Gen Digital Solutions for modern businesses.</p>
+            <p>Next-Gen Digital Solutions for modern businesses.</p>
+            <p>
+                Address: MMR Complex, Tech City, Tamil Nadu<br>
+                Phone: +1 8855785460<br>
+                Email: stackly.@info.com
+            </p>
+        </div>
+
+        <!-- ABOUT COMPANY -->
+        <div class="footer-section about">
+            <h3>About Company</h3>
+            <p>We deliver trusted digital solutions for businesses worldwide.</p>
+
+            <a class="footer-btn" href="about.html">More Info</a>
+            <a class="footer-btn" href="contact.html">Contact Us</a>
+        </div>
+
+        <!-- HELP LINKS -->
+        <div class="footer-section links">
+            <h3>Help Us</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Service</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="policy.html">Policy</a></li>
+                <li><a href="refunds.html">Refunds</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="footer-section newsletter">
+            <h3>Newsletter</h3>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" target="_blank"><img src="assets/facebook.png"></a>
+                <a href="https://www.instagram.com/" target="_blank"><img src="assets/instagram.png"></a>
+                <a href="https://www.linkedin.com/in?_l=en_US" target="_blank"><img src="assets/linkedin.png"></a>
+            </div>
+
+            <form class="search-bar">
+                <input type="text" placeholder="Search here...">
+                <button type="submit">Go</button>
+            </form>
+
+            <p class="note">Stay updated with Stackly technology insights.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">© 2024 Stackly — All Rights Reserved</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

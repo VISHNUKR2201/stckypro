@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard – Stackly</title>
+
+    <!-- Load Main Website Style -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Dashboard Style -->
+    <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body>
+
+<!-- NAVBAR (Same as website) -->
+<header class="header">
+    <nav class="nav">
+
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="assets/logo-removebg-preview.png" 
+                     alt="Stackly Logo"
+                     class="logo-img">
+            </a>
+        </div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="hr-employers.html">HR Employers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        </ul>
+
+        <div class="nav-toggle" id="navToggle">☰</div>
+    </nav>
+</header>
+
+
+<!-- DASHBOARD -->
+<div class="dashboard-container">
+
+    <!-- TOP AREA -->
+    <div class="dashboard-top">
+        <h1>Stackly Dashboard</h1>
+        <p>Welcome back, Vishnu 👋</p>
+    </div>
+
+    <!-- KPI CARDS -->
+    <section class="kpi-row">
+
+        <div class="kpi-card">
+            <h3>Daily Sales</h3>
+            <h2>$ 249.95</h2>
+            <p class="green">↑ 7% Today</p>
+            <div class="progress"><div style="width: 67%;"></div></div>
+        </div>
+
+        <div class="kpi-card">
+            <h3>Monthly Sales</h3>
+            <h2>$ 2,942.32</h2>
+            <p class="red">↓ 4% This Month</p>
+            <div class="progress purple"><div style="width: 36%;"></div></div>
+        </div>
+
+        <div class="kpi-card">
+            <h3>Yearly Sales</h3>
+            <h2>$ 8,638.32</h2>
+            <p class="green">↑ 12% Year</p>
+            <div class="progress blue"><div style="width: 80%;"></div></div>
+        </div>
+
+    </section>
+
+    <!-- SOCIAL CARDS -->
+    <section class="social-row">
+
+        <div class="social-card">
+            <div class="icon fb">f</div>
+            <h2>12,281</h2>
+            <p class="green">+7.2% Likes</p>
+            <div class="mini-bar"><div style="width: 35%;"></div></div>
+        </div>
+
+        <div class="social-card">
+            <div class="icon tw">t</div>
+            <h2>11,200</h2>
+            <p class="green">+6.2% Likes</p>
+            <div class="mini-bar"><div style="width: 50%;"></div></div>
+        </div>
+
+        <div class="social-card">
+            <div class="icon g">G+</div>
+            <h2>10,500</h2>
+            <p class="green">+5.9% Likes</p>
+            <div class="mini-bar"><div style="width: 48%;"></div></div>
+        </div>
+
+    </section>
+
+    <!-- RATING + USERS -->
+    <section class="grid-2">
+
+        <!-- RATING -->
+        <div class="rating-card">
+            <h3>Rating</h3>
+            <h1>4.7 ⭐</h1>
+
+            <div class="stars">
+                <p>⭐ 5</p>
+                <div class="bar"><div style="width: 90%;"></div></div>
+            </div>
+
+            <div class="stars">
+                <p>⭐ 4</p>
+                <div class="bar"><div style="width: 60%;"></div></div>
+            </div>
+
+            <div class="stars">
+                <p>⭐ 3</p>
+                <div class="bar"><div style="width: 30%;"></div></div>
+            </div>
+
+        </div>
+
+        <!-- RECENT USERS -->
+        <div class="users-card">
+            <h3>Recent Users</h3>
+
+            <div class="user-row">
+                <div class="user-icon">A</div>
+                <div>
+                    <h4>Isabella Christensen</h4>
+                    <p>Lorem Ipsum dummy text…</p>
+                </div>
+                <span class="green-dot"></span>
+            </div>
+
+            <div class="user-row">
+                <div class="user-icon">M</div>
+                <div>
+                    <h4>Mathilde Andersen</h4>
+                    <p>Lorem Ipsum dummy text…</p>
+                </div>
+                <span class="red-dot"></span>
+            </div>
+
+        </div>
+
+    </section>
+</div>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- BRAND / ADDRESS -->
+        <div class="footer-section brand">
+    <img src="assets/logo-removebg-preview.png" class="footer-logo-img" alt="Stackly Logo">
+            <p>Next-Gen Digital Solutions for modern businesses.</p>
+            <p>Next-Gen Digital Solutions for modern businesses.</p>
+            <p>
+                Address: MMR Complex, Tech City, Tamil Nadu<br>
+                Phone: +1 8855785460<br>
+                Email: stackly.@info.com
+            </p>
+        </div>
+
+        <!-- ABOUT COMPANY -->
+        <div class="footer-section about">
+            <h3>About Company</h3>
+            <p>We deliver trusted digital solutions for businesses worldwide.</p>
+
+            <a class="footer-btn" href="about.html">More Info</a>
+            <a class="footer-btn" href="contact.html">Contact Us</a>
+        </div>
+
+        <!-- HELP LINKS -->
+        <div class="footer-section links">
+            <h3>Help Us</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Service</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="policy.html">Policy</a></li>
+                <li><a href="refunds.html">Refunds</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="footer-section newsletter">
+            <h3>Newsletter</h3>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" target="_blank"><img src="assets/facebook.png"></a>
+                <a href="https://www.instagram.com/" target="_blank"><img src="assets/instagram.png"></a>
+                <a href="https://www.linkedin.com/in?_l=en_US" target="_blank"><img src="assets/linkedin.png"></a>
+            </div>
+
+            <form class="search-bar">
+                <input type="text" placeholder="Search here...">
+                <button type="submit">Go</button>
+            </form>
+
+            <p class="note">Stay updated with Stackly technology insights.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">© 2024 Stackly — All Rights Reserved</div>
+</footer>
+
+
+</body>
+</html>
